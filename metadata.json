@@ -1,0 +1,5 @@
+{
+  "name": "AI Ad Analyzer & Recommender",
+  "description": "An intelligent application that analyzes video or image advertisements using Gemini. It provides detailed insights based on user queries and recommends creative new ad concepts.",
+  "requestFramePermissions": []
+}
